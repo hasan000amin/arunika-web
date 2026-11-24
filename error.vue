@@ -19,11 +19,16 @@ function go(path: string) {
     <main class="flex-1">
       <section class="lamp-glow relative overflow-hidden pt-[72px]">
         <div class="mx-auto max-w-6xl px-5 pb-24 pt-16 text-center sm:px-8 sm:pt-24">
-          <svg viewBox="0 0 64 64" class="mx-auto h-14 w-14 opacity-40" aria-hidden="true">
-            <path d="M32 6c5.4 7.4 10.8 12.7 10.8 19.8A10.8 10.8 0 1 1 21.2 25.8C21.2 18.7 26.6 13.4 32 6z" fill="#D9A441" />
-            <rect x="20" y="46" width="24" height="4" rx="2" class="fill-ink dark:fill-paper" />
-          </svg>
-          <p class="mt-10 font-display text-[88px] font-medium italic leading-none text-lamp-500 dark:text-lamp-400 sm:text-[120px]">
+          <ClientOnly>
+            <ThreeFlame class="mx-auto h-36 w-36 sm:h-44 sm:w-44" />
+            <template #fallback>
+              <svg viewBox="0 0 64 64" class="mx-auto h-14 w-14 opacity-40" aria-hidden="true">
+                <path d="M32 6c5.4 7.4 10.8 12.7 10.8 19.8A10.8 10.8 0 1 1 21.2 25.8C21.2 18.7 26.6 13.4 32 6z" fill="#D9A441" />
+                <rect x="20" y="46" width="24" height="4" rx="2" class="fill-ink dark:fill-paper" />
+              </svg>
+            </template>
+          </ClientOnly>
+          <p class="mt-6 font-display text-[88px] font-medium italic leading-none text-lamp-500 dark:text-lamp-400 sm:text-[120px]">
             {{ error.statusCode }}
           </p>
           <p class="mt-8 text-[12px] font-semibold uppercase tracking-mega text-lamp-600 dark:text-lamp-300">

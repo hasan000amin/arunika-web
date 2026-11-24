@@ -22,11 +22,16 @@ function isLive(status: string) {
     <section class="lamp-glow relative overflow-hidden pt-[72px]">
       <div class="mx-auto max-w-6xl px-5 pb-16 pt-16 text-center sm:px-8 sm:pt-24">
         <Reveal>
-          <svg viewBox="0 0 64 64" class="mx-auto h-14 w-14" aria-hidden="true">
-            <path d="M32 6c5.4 7.4 10.8 12.7 10.8 19.8A10.8 10.8 0 1 1 21.2 25.8C21.2 18.7 26.6 13.4 32 6z" fill="#D9A441" />
-            <rect x="20" y="46" width="24" height="4" rx="2" class="fill-ink dark:fill-paper" />
-          </svg>
-          <p class="mt-8 text-[12px] font-semibold uppercase tracking-mega text-lamp-600 dark:text-lamp-300">
+          <ClientOnly>
+            <ThreeFlame class="mx-auto h-48 w-48 sm:h-60 sm:w-60" />
+            <template #fallback>
+              <svg viewBox="0 0 64 64" class="mx-auto h-14 w-14" aria-hidden="true">
+                <path d="M32 6c5.4 7.4 10.8 12.7 10.8 19.8A10.8 10.8 0 1 1 21.2 25.8C21.2 18.7 26.6 13.4 32 6z" fill="#D9A441" />
+                <rect x="20" y="46" width="24" height="4" rx="2" class="fill-ink dark:fill-paper" />
+              </svg>
+            </template>
+          </ClientOnly>
+          <p class="mt-4 text-[12px] font-semibold uppercase tracking-mega text-lamp-600 dark:text-lamp-300">
             {{ $t('hero.eyebrow') }}
           </p>
           <h1 class="mx-auto mt-6 max-w-4xl font-display text-[42px] font-medium leading-[1.08] sm:text-6xl lg:text-7xl">
