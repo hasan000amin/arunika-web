@@ -1,20 +1,33 @@
 <script setup lang="ts">
-const { locale } = useI18n()
-const switchLocalePath = useSwitchLocalePath()
+const { locale, setLocale } = useI18n()
 const colorMode = useColorMode()
+const route = useRoute()
 const menuOpen = ref(false)
 
 const isDark = computed(() => colorMode.value === 'dark')
 function toggleColor() {
   colorMode.preference = isDark.value ? 'light' : 'dark'
 }
+
+const links = [
+  { to: '/tentang', key: 'nav.about' },
+  { to: '/divisi', key: 'nav.divisions' },
+  { to: '/produk', key: 'nav.products' },
+  { to: '/kontak', key: 'nav.contact' }
+]
+function linkClass(to: string) {
+  return route.path === to
+    ? 'text-lamp-700 dark:text-lamp-300'
+    : 'text-ink/70 transition hover:text-ink dark:text-paper/70 dark:hover:text-paper'
+}
+watch(() => route.path, () => { menuOpen.value = false })
 </script>
 
 <template>
   <header class="fixed inset-x-0 top-0 z-50 border-b border-ink/10 bg-paper/85 backdrop-blur-md dark:border-white/10 dark:bg-coal/85">
     <div class="mx-auto flex h-[72px] max-w-6xl items-center justify-between px-5 sm:px-8">
       <!-- Brand -->
-      <a href="#top" class="flex items-center gap-3">
+      <NuxtLink to="/" class="flex items-center gap-3">
         <span class="grid h-10 w-10 place-items-center rounded-xl bg-ink dark:bg-lamp-400">
           <svg viewBox="0 0 64 64" class="h-6 w-6" aria-hidden="true">
             <path d="M32 8c4.5 6.2 9 10.6 9 16.5A9 9 0 1 1 23 26.5C23 20.6 27.5 16.2 32 8z" class="fill-paper dark:fill-coal" />
@@ -25,29 +38,28 @@ function toggleColor() {
           <span class="block font-display text-[19px] font-semibold tracking-wide">ARUNIKA</span>
           <span class="mt-1 block whitespace-nowrap text-[10px] font-semibold uppercase tracking-[0.18em] text-ink/60 dark:text-paper/60 sm:tracking-mega">Pelita Nusantara</span>
         </span>
-      </a>
+      </NuxtLink>
 
       <!-- Nav desktop -->
       <nav class="hidden items-center gap-8 text-[15px] font-medium md:flex">
-        <a href="#about" class="text-ink/70 transition hover:text-ink dark:text-paper/70 dark:hover:text-paper">{{ $t('nav.about') }}</a>
-        <a href="#divisions" class="text-ink/70 transition hover:text-ink dark:text-paper/70 dark:hover:text-paper">{{ $t('nav.divisions') }}</a>
-        <a href="#products" class="text-ink/70 transition hover:text-ink dark:text-paper/70 dark:hover:text-paper">{{ $t('nav.products') }}</a>
-        <a href="#contact" class="text-ink/70 transition hover:text-ink dark:text-paper/70 dark:hover:text-paper">{{ $t('nav.contact') }}</a>
+        <NuxtLink v-for="l in links" :key="l.to" :to="l.to" :class="linkClass(l.to)">{{ $t(l.key) }}</NuxtLink>
       </nav>
 
       <div class="flex items-center gap-2 sm:gap-3">
-        <!-- Bahasa -->
+        <!-- Bahasa: mengganti bahasa di halaman yang sama, URL tidak berubah -->
         <div class="flex items-center rounded-full border border-ink/15 p-1 text-[13px] font-semibold dark:border-white/15">
-          <NuxtLink
-            :to="switchLocalePath('id')"
+          <button
+            type="button"
             class="rounded-full px-2.5 py-1 transition"
             :class="locale === 'id' ? 'bg-ink text-paper dark:bg-lamp-400 dark:text-coal' : 'text-ink/60 hover:text-ink dark:text-paper/60 dark:hover:text-paper'"
-          >ID</NuxtLink>
-          <NuxtLink
-            :to="switchLocalePath('en')"
+            @click="setLocale('id')"
+          >ID</button>
+          <button
+            type="button"
             class="rounded-full px-2.5 py-1 transition"
             :class="locale === 'en' ? 'bg-ink text-paper dark:bg-lamp-400 dark:text-coal' : 'text-ink/60 hover:text-ink dark:text-paper/60 dark:hover:text-paper'"
-          >EN</NuxtLink>
+            @click="setLocale('en')"
+          >EN</button>
         </div>
 
         <!-- Dark mode -->
@@ -84,10 +96,12 @@ function toggleColor() {
     <!-- Panel mobile -->
     <div v-if="menuOpen" class="border-t border-ink/10 px-5 py-4 dark:border-white/10 md:hidden">
       <nav class="flex flex-col gap-1 text-[15px] font-medium">
-        <a href="#about" class="rounded-lg px-3 py-2 hover:bg-ink/5 dark:hover:bg-white/5" @click="menuOpen = false">{{ $t('nav.about') }}</a>
-        <a href="#divisions" class="rounded-lg px-3 py-2 hover:bg-ink/5 dark:hover:bg-white/5" @click="menuOpen = false">{{ $t('nav.divisions') }}</a>
-        <a href="#products" class="rounded-lg px-3 py-2 hover:bg-ink/5 dark:hover:bg-white/5" @click="menuOpen = false">{{ $t('nav.products') }}</a>
-        <a href="#contact" class="rounded-lg px-3 py-2 hover:bg-ink/5 dark:hover:bg-white/5" @click="menuOpen = false">{{ $t('nav.contact') }}</a>
+        <NuxtLink
+          v-for="l in links"
+          :key="l.to"
+          :to="l.to"
+          class="rounded-lg px-3 py-2 hover:bg-ink/5 dark:hover:bg-white/5"
+        >{{ $t(l.key) }}</NuxtLink>
       </nav>
     </div>
   </header>

@@ -43,7 +43,7 @@ export default defineNuxtConfig({
 
   i18n: {
     defaultLocale: 'id',
-    strategy: 'prefix_except_default',
+    strategy: 'no_prefix',
     langDir: 'locales',
     lazy: true,
     locales: [
