@@ -71,7 +71,7 @@ const focus = computed(() => tm('divisions.focus') as { title: string; desc: str
             <p class="mt-3 leading-relaxed text-ink/70 dark:text-paper/70">{{ $t('divisions.ctaSub') }}</p>
           </div>
           <NuxtLink
-            to="/produk"
+            to="/products"
             class="rounded-full bg-ink px-6 py-3 text-[15px] font-semibold text-paper transition hover:bg-soot dark:bg-lamp-400 dark:text-coal dark:hover:bg-lamp-300"
           >{{ $t('nav.products') }}</NuxtLink>
         </div>

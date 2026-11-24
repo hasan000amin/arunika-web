@@ -39,11 +39,11 @@ function isLive(status: string) {
           </p>
           <div class="mt-10 flex flex-wrap items-center justify-center gap-3">
             <NuxtLink
-              to="/divisi"
+              to="/divisions"
               class="rounded-full bg-ink px-7 py-3.5 text-[15px] font-semibold text-paper transition hover:bg-soot dark:bg-lamp-400 dark:text-coal dark:hover:bg-lamp-300"
             >{{ $t('hero.ctaPrimary') }}</NuxtLink>
             <NuxtLink
-              to="/kontak"
+              to="/contact"
               class="rounded-full border border-ink/25 px-7 py-3.5 text-[15px] font-semibold transition hover:border-ink/60 dark:border-white/25 dark:hover:border-white/60"
             >{{ $t('hero.ctaSecondary') }}</NuxtLink>
           </div>
@@ -71,7 +71,7 @@ function isLive(status: string) {
         <Reveal :delay="120">
           <p class="text-lg leading-relaxed text-ink/75 dark:text-paper/75">{{ $t('about.p1') }}</p>
           <NuxtLink
-            to="/tentang"
+            to="/about"
             class="mt-7 inline-flex items-center gap-2 text-[15px] font-semibold text-lamp-700 transition hover:text-lamp-600 dark:text-lamp-300 dark:hover:text-lamp-200"
           >
             {{ $t('home.aboutMore') }}
@@ -92,7 +92,7 @@ function isLive(status: string) {
           </Reveal>
           <Reveal :delay="140">
             <NuxtLink
-              to="/divisi"
+              to="/divisions"
               class="inline-flex items-center gap-2 rounded-full bg-lamp-400 px-6 py-3 text-[15px] font-semibold text-coal transition hover:bg-lamp-300"
             >
               {{ $t('home.divisionsMore') }}
@@ -112,7 +112,7 @@ function isLive(status: string) {
             <h2 class="mt-5 font-display text-4xl font-medium leading-tight sm:text-5xl">{{ $t('products.title') }}</h2>
           </div>
           <NuxtLink
-            to="/produk"
+            to="/products"
             class="inline-flex items-center gap-2 text-[15px] font-semibold text-lamp-700 transition hover:text-lamp-600 dark:text-lamp-300 dark:hover:text-lamp-200"
           >
             {{ $t('home.productsMore') }}
@@ -149,7 +149,7 @@ function isLive(status: string) {
           <p class="mx-auto mt-5 max-w-xl text-lg leading-relaxed text-ink/70 dark:text-paper/70">{{ $t('contact.sub') }}</p>
           <div class="mt-10">
             <NuxtLink
-              to="/kontak"
+              to="/contact"
               class="rounded-full bg-ink px-7 py-3.5 text-[15px] font-semibold text-paper transition hover:bg-soot dark:bg-lamp-400 dark:text-coal dark:hover:bg-lamp-300"
             >{{ $t('home.contactMore') }}</NuxtLink>
           </div>

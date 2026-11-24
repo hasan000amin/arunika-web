@@ -57,7 +57,7 @@ const facts = computed(() => tm('about.facts') as { label: string; value: string
               <p class="mt-3 leading-relaxed text-paper/70">{{ $t('about.ctaSub') }}</p>
             </div>
             <NuxtLink
-              to="/kontak"
+              to="/contact"
               class="rounded-full bg-lamp-400 px-6 py-3 text-[15px] font-semibold text-coal transition hover:bg-lamp-300"
             >{{ $t('nav.contact') }}</NuxtLink>
           </div>

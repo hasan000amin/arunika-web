@@ -44,7 +44,7 @@ function go(path: string) {
             <button
               type="button"
               class="rounded-full border border-ink/25 px-7 py-3.5 text-[15px] font-semibold transition hover:border-ink/60 dark:border-white/25 dark:hover:border-white/60"
-              @click="go('/produk')"
+              @click="go('/products')"
             >{{ $t('error.products') }}</button>
           </div>
         </div>

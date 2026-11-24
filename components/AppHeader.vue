@@ -10,10 +10,10 @@ function toggleColor() {
 }
 
 const links = [
-  { to: '/tentang', key: 'nav.about' },
-  { to: '/divisi', key: 'nav.divisions' },
-  { to: '/produk', key: 'nav.products' },
-  { to: '/kontak', key: 'nav.contact' }
+  { to: '/about', key: 'nav.about' },
+  { to: '/divisions', key: 'nav.divisions' },
+  { to: '/products', key: 'nav.products' },
+  { to: '/contact', key: 'nav.contact' }
 ]
 function linkClass(to: string) {
   return route.path === to
@@ -51,15 +51,15 @@ watch(() => route.path, () => { menuOpen.value = false })
           <button
             type="button"
             class="rounded-full px-2.5 py-1 transition"
-            :class="locale === 'id' ? 'bg-ink text-paper dark:bg-lamp-400 dark:text-coal' : 'text-ink/60 hover:text-ink dark:text-paper/60 dark:hover:text-paper'"
-            @click="setLocale('id')"
-          >ID</button>
-          <button
-            type="button"
-            class="rounded-full px-2.5 py-1 transition"
             :class="locale === 'en' ? 'bg-ink text-paper dark:bg-lamp-400 dark:text-coal' : 'text-ink/60 hover:text-ink dark:text-paper/60 dark:hover:text-paper'"
             @click="setLocale('en')"
           >EN</button>
+          <button
+            type="button"
+            class="rounded-full px-2.5 py-1 transition"
+            :class="locale === 'id' ? 'bg-ink text-paper dark:bg-lamp-400 dark:text-coal' : 'text-ink/60 hover:text-ink dark:text-paper/60 dark:hover:text-paper'"
+            @click="setLocale('id')"
+          >ID</button>
         </div>
 
         <!-- Dark mode -->

@@ -26,15 +26,15 @@ const year = new Date().getFullYear()
       <div>
         <h3 class="text-sm font-semibold uppercase tracking-widest text-ink/50 dark:text-paper/50">{{ $t('footer.menuTitle') }}</h3>
         <nav class="mt-4 flex flex-col gap-2.5 text-[15px] font-medium">
-          <NuxtLink to="/tentang" class="text-ink/75 transition hover:text-ink dark:text-paper/75 dark:hover:text-paper">{{ $t('nav.about') }}</NuxtLink>
-          <NuxtLink to="/divisi" class="text-ink/75 transition hover:text-ink dark:text-paper/75 dark:hover:text-paper">{{ $t('nav.divisions') }}</NuxtLink>
-          <NuxtLink to="/produk" class="text-ink/75 transition hover:text-ink dark:text-paper/75 dark:hover:text-paper">{{ $t('nav.products') }}</NuxtLink>
-          <NuxtLink to="/kontak" class="text-ink/75 transition hover:text-ink dark:text-paper/75 dark:hover:text-paper">{{ $t('nav.contact') }}</NuxtLink>
+          <NuxtLink to="/about" class="text-ink/75 transition hover:text-ink dark:text-paper/75 dark:hover:text-paper">{{ $t('nav.about') }}</NuxtLink>
+          <NuxtLink to="/divisions" class="text-ink/75 transition hover:text-ink dark:text-paper/75 dark:hover:text-paper">{{ $t('nav.divisions') }}</NuxtLink>
+          <NuxtLink to="/products" class="text-ink/75 transition hover:text-ink dark:text-paper/75 dark:hover:text-paper">{{ $t('nav.products') }}</NuxtLink>
+          <NuxtLink to="/contact" class="text-ink/75 transition hover:text-ink dark:text-paper/75 dark:hover:text-paper">{{ $t('nav.contact') }}</NuxtLink>
         </nav>
         <h3 class="mt-7 text-sm font-semibold uppercase tracking-widest text-ink/50 dark:text-paper/50">{{ $t('footer.legalTitle') }}</h3>
         <nav class="mt-4 flex flex-col gap-2.5 text-[15px] font-medium">
-          <NuxtLink to="/privasi" class="text-ink/75 transition hover:text-ink dark:text-paper/75 dark:hover:text-paper">{{ $t('nav.privacy') }}</NuxtLink>
-          <NuxtLink to="/ketentuan" class="text-ink/75 transition hover:text-ink dark:text-paper/75 dark:hover:text-paper">{{ $t('nav.terms') }}</NuxtLink>
+          <NuxtLink to="/privacy" class="text-ink/75 transition hover:text-ink dark:text-paper/75 dark:hover:text-paper">{{ $t('nav.privacy') }}</NuxtLink>
+          <NuxtLink to="/terms" class="text-ink/75 transition hover:text-ink dark:text-paper/75 dark:hover:text-paper">{{ $t('nav.terms') }}</NuxtLink>
         </nav>
       </div>
 
