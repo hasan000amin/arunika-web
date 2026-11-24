@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 96px;
+}
+
+body {
+  @apply bg-paper text-ink font-sans antialiased;
+  transition: background-color 0.5s ease, color 0.5s ease;
+}
+
+.dark body {
+  @apply bg-coal text-paper;
+}
+
+::selection {
+  background: #d9a441;
+  color: #14110d;
+}
+
+/* Sinar pelita: cahaya radial lembut di belakang hero dan band kontak. */
+.lamp-glow {
+  background:
+    radial-gradient(ellipse 60% 45% at 50% 0%, rgba(217, 164, 65, 0.22), transparent 65%),
+    radial-gradient(ellipse 40% 30% at 85% 100%, rgba(217, 164, 65, 0.1), transparent 70%);
+}
+.dark .lamp-glow {
+  background:
+    radial-gradient(ellipse 60% 45% at 50% 0%, rgba(217, 164, 65, 0.16), transparent 65%),
+    radial-gradient(ellipse 40% 30% at 85% 100%, rgba(217, 164, 65, 0.08), transparent 70%);
+}
+
+/* Animasi muncul saat section masuk layar. */
+.reveal {
+  opacity: 0;
+  transform: translateY(26px);
+  transition:
+    opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
