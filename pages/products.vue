@@ -16,7 +16,7 @@ function isLive(status: string) {
 
 <template>
   <div>
-    <PageHero :eyebrow="$t('products.eyebrow')" :title="$t('products.title')" :sub="$t('products.sub')" />
+    <PageHero :eyebrow="$t('products.eyebrow')" :title="$t('products.title')" :sub="$t('products.sub')" scene="gems" />
 
     <section class="mx-auto max-w-6xl px-5 pb-20 sm:px-8 sm:pb-24">
       <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">

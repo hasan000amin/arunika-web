@@ -1,16 +1,17 @@
 <script setup lang="ts">
-defineProps<{
+withDefaults(defineProps<{
   eyebrow: string
   title: string
   sub?: string
-}>()
+  scene?: string
+}>(), { scene: 'globe' })
 </script>
 
 <template>
   <section class="lamp-glow relative overflow-hidden pt-[72px]">
     <div class="pointer-events-none absolute inset-0" aria-hidden="true">
       <ClientOnly>
-        <ThreeFlame mode="dust" class="h-full w-full opacity-70" />
+        <ThreeScene :scene="scene" class="h-full w-full opacity-70" />
       </ClientOnly>
     </div>
     <div class="relative mx-auto max-w-6xl px-5 pb-14 pt-16 sm:px-8 sm:pt-20">

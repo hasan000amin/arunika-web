@@ -9,7 +9,7 @@ const focus = computed(() => tm('divisions.focus') as { title: string; desc: str
 
 <template>
   <div>
-    <PageHero :eyebrow="$t('divisions.eyebrow')" :title="$t('divisions.title')" :sub="$t('divisions.sub')" />
+    <PageHero :eyebrow="$t('divisions.eyebrow')" :title="$t('divisions.title')" :sub="$t('divisions.sub')" scene="orbit" />
 
     <section class="mx-auto max-w-6xl px-5 pb-20 sm:px-8 sm:pb-24">
       <Reveal>

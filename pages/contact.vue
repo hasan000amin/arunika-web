@@ -8,7 +8,7 @@ const topics = computed(() => tm('contact.topics') as { title: string; desc: str
 
 <template>
   <div>
-    <PageHero :eyebrow="$t('contact.eyebrow')" :title="$t('contact.title')" :sub="$t('contact.sub')" />
+    <PageHero :eyebrow="$t('contact.eyebrow')" :title="$t('contact.title')" :sub="$t('contact.sub')" scene="waves" />
 
     <section class="mx-auto max-w-6xl px-5 pb-20 sm:px-8 sm:pb-24">
       <Reveal>

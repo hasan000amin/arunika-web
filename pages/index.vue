@@ -20,10 +20,15 @@ function isLive(status: string) {
   <div>
     <!-- ================= HERO ================= -->
     <section class="lamp-glow relative overflow-hidden pt-[72px]">
-      <div class="mx-auto max-w-6xl px-5 pb-16 pt-16 text-center sm:px-8 sm:pt-24">
+      <div class="pointer-events-none absolute inset-0" aria-hidden="true">
+        <ClientOnly>
+          <ThreeScene scene="dust" class="h-full w-full opacity-70" />
+        </ClientOnly>
+      </div>
+      <div class="relative mx-auto max-w-6xl px-5 pb-16 pt-16 text-center sm:px-8 sm:pt-24">
         <Reveal>
           <ClientOnly>
-            <ThreeFlame class="mx-auto h-48 w-48 sm:h-60 sm:w-60" />
+            <ThreeScene scene="flame" grand class="mx-auto h-56 w-56 sm:h-72 sm:w-72" />
             <template #fallback>
               <svg viewBox="0 0 64 64" class="mx-auto h-14 w-14" aria-hidden="true">
                 <path d="M32 6c5.4 7.4 10.8 12.7 10.8 19.8A10.8 10.8 0 1 1 21.2 25.8C21.2 18.7 26.6 13.4 32 6z" fill="#D9A441" />

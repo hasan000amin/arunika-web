@@ -14,6 +14,7 @@ const sections = computed(() => tm(`${props.docKey}.sections`) as { title: strin
       :eyebrow="t(`${docKey}.eyebrow`)"
       :title="t(`${docKey}.title`)"
       :sub="t(`${docKey}.intro`)"
+      :scene="docKey === 'privacy' ? 'vault' : 'grid'"
     />
     <section class="mx-auto max-w-4xl px-5 pb-24 sm:px-8">
       <p class="text-sm font-medium text-ink/50 dark:text-paper/50">{{ t(`${docKey}.updated`) }}</p>

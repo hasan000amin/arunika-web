@@ -9,7 +9,7 @@ const facts = computed(() => tm('about.facts') as { label: string; value: string
 
 <template>
   <div>
-    <PageHero :eyebrow="$t('about.eyebrow')" :title="$t('about.title')" :sub="$t('about.p1')" />
+    <PageHero :eyebrow="$t('about.eyebrow')" :title="$t('about.title')" :sub="$t('about.p1')" scene="globe" />
 
     <section class="mx-auto max-w-6xl px-5 pb-20 sm:px-8 sm:pb-24">
       <div class="grid gap-10 md:grid-cols-2 md:gap-16">
