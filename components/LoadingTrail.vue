@@ -9,7 +9,7 @@
 
 const INTRO_PATH = 'M 14 108 C 96 108 128 44 210 44 C 292 44 322 104 426 52'
 const ROUTE_PATH = 'M -10 16 C 240 6 480 22 720 12 C 960 2 1200 20 1450 10'
-const INTRO_MS = 950
+const INTRO_MS = 1250
 
 const introPath = ref<SVGPathElement | null>(null)
 const introGlow = ref<SVGPathElement | null>(null)
@@ -104,9 +104,9 @@ onBeforeUnmount(() => {
     <svg class="w-[min(440px,72vw)]" viewBox="0 0 440 160" fill="none">
       <defs>
         <linearGradient id="ltIntroGrad" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="440" y2="0">
-          <stop offset="0" stop-color="#C68F2E" stop-opacity="0.04" />
-          <stop offset="0.45" stop-color="#C68F2E" stop-opacity="0.35" />
-          <stop offset="0.8" stop-color="#D9A441" stop-opacity="0.8" />
+          <stop offset="0" stop-color="#C68F2E" stop-opacity="0.25" />
+          <stop offset="0.45" stop-color="#C68F2E" stop-opacity="0.65" />
+          <stop offset="0.8" stop-color="#D9A441" stop-opacity="0.95" />
           <stop offset="1" stop-color="#E3B45F" stop-opacity="1" />
         </linearGradient>
       </defs>
@@ -115,24 +115,24 @@ onBeforeUnmount(() => {
         :d="INTRO_PATH"
         pathLength="100"
         stroke="#D9A441"
-        stroke-width="7"
+        stroke-width="13"
         stroke-linecap="round"
-        opacity="0.3"
-        style="filter: blur(6px); stroke-dasharray: 100; stroke-dashoffset: 100"
+        opacity="0.5"
+        style="filter: blur(8px); stroke-dasharray: 100; stroke-dashoffset: 100"
       />
       <path
         ref="introPath"
         :d="INTRO_PATH"
         pathLength="100"
         stroke="url(#ltIntroGrad)"
-        stroke-width="2.5"
+        stroke-width="5"
         stroke-linecap="round"
-        style="stroke-dasharray: 100; stroke-dashoffset: 100"
+        style="stroke-dasharray: 100; stroke-dashoffset: 100; filter: drop-shadow(0 0 6px rgba(217, 164, 65, 0.55))"
       />
       <g ref="introDot" opacity="0">
-        <circle r="8" fill="#E3B45F" opacity="0.45" style="filter: blur(4px)" />
-        <circle r="2.8" fill="#EECF95" />
-        <circle r="1.2" fill="#FBF3E2" />
+        <circle r="13" fill="#E3B45F" opacity="0.5" style="filter: blur(5px)" />
+        <circle r="4.6" fill="#EECF95" />
+        <circle r="2" fill="#FBF3E2" />
       </g>
     </svg>
   </div>
@@ -152,8 +152,8 @@ onBeforeUnmount(() => {
     >
       <defs>
         <linearGradient id="ltRouteGrad" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1440" y2="0">
-          <stop offset="0" stop-color="#C68F2E" stop-opacity="0.05" />
-          <stop offset="0.55" stop-color="#D9A441" stop-opacity="0.55" />
+          <stop offset="0" stop-color="#C68F2E" stop-opacity="0.2" />
+          <stop offset="0.55" stop-color="#D9A441" stop-opacity="0.8" />
           <stop offset="1" stop-color="#E3B45F" stop-opacity="1" />
         </linearGradient>
       </defs>
@@ -163,10 +163,10 @@ onBeforeUnmount(() => {
         :d="ROUTE_PATH"
         pathLength="100"
         stroke="#D9A441"
-        stroke-width="6"
+        stroke-width="10"
         stroke-linecap="round"
-        opacity="0.3"
-        style="filter: blur(5px)"
+        opacity="0.45"
+        style="filter: blur(6px)"
       />
       <path
         class="lt-route-line"
@@ -174,8 +174,9 @@ onBeforeUnmount(() => {
         :d="ROUTE_PATH"
         pathLength="100"
         stroke="url(#ltRouteGrad)"
-        stroke-width="2"
+        stroke-width="3.5"
         stroke-linecap="round"
+        style="filter: drop-shadow(0 0 5px rgba(217, 164, 65, 0.5))"
       />
     </svg>
   </div>
@@ -184,12 +185,12 @@ onBeforeUnmount(() => {
 <style scoped>
 /* Komet emas menyapu jalur atas saat halaman berganti. */
 .lt-route-run {
-  stroke-dasharray: 30 70;
+  stroke-dasharray: 38 62;
   animation: lt-sweep 1.15s linear infinite;
 }
 @keyframes lt-sweep {
   from { stroke-dashoffset: 100; }
-  to { stroke-dashoffset: -30; }
+  to { stroke-dashoffset: -38; }
 }
 /* Saat halaman selesai dimuat: jalur tergambar utuh lalu lapis memudar. */
 .lt-route-done {
