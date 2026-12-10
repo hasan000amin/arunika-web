@@ -43,7 +43,6 @@ const year = new Date().getFullYear()
         <div class="mt-4 flex flex-col gap-2.5 text-[15px]">
           <a href="mailto:hello@arunikapelitanusantara.com" class="font-medium text-ink/85 transition hover:text-lamp-600 dark:text-paper/85 dark:hover:text-lamp-300">hello@arunikapelitanusantara.com</a>
           <a href="https://arunikapelitanusantara.com" class="text-ink/75 transition hover:text-ink dark:text-paper/75 dark:hover:text-paper">arunikapelitanusantara.com</a>
-          <a href="https://sketchdev.my.id" target="_blank" rel="noopener" class="text-ink/75 transition hover:text-ink dark:text-paper/75 dark:hover:text-paper">sketchdev.my.id</a>
         </div>
       </div>
     </div>

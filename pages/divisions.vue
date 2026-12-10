@@ -16,7 +16,7 @@ const focus = computed(() => tm('divisions.focus') as { title: string; desc: str
         <article class="grid gap-8 rounded-[28px] border border-ink/10 bg-white/50 p-8 dark:border-white/10 dark:bg-white/5 sm:p-10 lg:grid-cols-[280px_1fr] lg:gap-12">
           <div>
             <div class="grid h-24 w-24 place-items-center rounded-3xl bg-gradient-to-br from-lamp-200 to-lamp-500 font-display text-5xl font-semibold text-coal shadow-[0_16px_36px_-12px_rgba(217,164,65,0.55)]">
-              S
+              A
             </div>
             <h2 class="mt-6 font-display text-3xl font-semibold">{{ $t('divisions.studio.name') }}</h2>
             <span class="mt-3 inline-block rounded-full border border-lamp-500/50 px-3.5 py-1.5 text-[13px] font-semibold text-lamp-700 dark:border-lamp-300/50 dark:text-lamp-200">
@@ -33,17 +33,6 @@ const focus = computed(() => tm('divisions.focus') as { title: string; desc: str
                 class="rounded-full bg-ink/[0.06] px-3.5 py-1.5 text-sm font-medium text-ink/80 dark:bg-white/[0.07] dark:text-paper/85"
               >{{ rt(fact as unknown as string) }}</span>
             </div>
-            <a
-              href="https://sketchdev.my.id"
-              target="_blank"
-              rel="noopener"
-              class="mt-8 inline-flex items-center gap-2 rounded-full bg-ink px-6 py-3 text-[15px] font-semibold text-paper transition hover:bg-soot dark:bg-lamp-400 dark:text-coal dark:hover:bg-lamp-300"
-            >
-              {{ $t('divisions.studio.linkLabel') }}
-              <svg viewBox="0 0 24 24" class="h-4 w-4 stroke-current" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M7 17L17 7M9 7h8v8" />
-              </svg>
-            </a>
           </div>
         </article>
       </Reveal>

@@ -33,5 +33,5 @@ npm run generate # ekspor statis ke .output/public (untuk hosting statis)
 
 ## Konten
 
-- Divisi produk: Sketch Dev Studio (https://sketchdev.my.id), studio game mobile.
+- Divisi produk: divisi produk digital, pengembangan aplikasi web dan mobile.
 - Kontak: hello@arunikapelitanusantara.com

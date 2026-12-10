@@ -29,7 +29,7 @@ export default defineNuxtConfig({
         {
           name: 'description',
           content:
-            'PT Arunika Pelita Nusantara is an Indonesian digital technology company. One of its product divisions is Sketch Dev Studio, a mobile game studio.'
+            'PT Arunika Pelita Nusantara is an Indonesian digital technology company. Its product work includes digital products and software development.'
         }
       ],
       link: [

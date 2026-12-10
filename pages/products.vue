@@ -46,12 +46,6 @@ function isLive(status: string) {
               <h2 class="font-display text-3xl font-medium">{{ $t('products.noteTitle') }}</h2>
               <p class="mt-3 leading-relaxed text-paper/70">{{ $t('products.note') }}</p>
             </div>
-            <a
-              href="https://sketchdev.my.id"
-              target="_blank"
-              rel="noopener"
-              class="rounded-full bg-lamp-400 px-6 py-3 text-[15px] font-semibold text-coal transition hover:bg-lamp-300"
-            >{{ $t('divisions.studio.linkLabel') }}</a>
           </div>
         </div>
       </Reveal>
