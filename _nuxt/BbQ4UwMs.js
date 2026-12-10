@@ -1,0 +1,1 @@
+import{_ as o}from"./Cb4J03IE.js";import{d as s,u as a,a as r,g as m,o as n}from"./MQ56nbrW.js";import"./BhNlVoLZ.js";import"./oSyfOkn3.js";const l=s({__name:"terms",setup(c){const{t:e}=a();return r({title:()=>e("meta.terms")}),(_,p)=>{const t=o;return n(),m(t,{"doc-key":"terms"})}}});export{l as default};

@@ -1,0 +1,1 @@
+import{d as n,v as c,a as l,o as _,c as r,b as e,x as d,e as m,p,y as f}from"./MQ56nbrW.js";const i={class:"min-h-screen flex flex-col"},u={class:"flex-1"},v=n({__name:"default",setup(h){const s=c({});return l({htmlAttrs:{lang:s.value.htmlAttrs?.lang}}),(a,x)=>{const t=d,o=f;return _(),r("div",i,[e(t),m("main",u,[p(a.$slots,"default")]),e(o)])}}});export{v as default};

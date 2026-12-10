@@ -1,0 +1,1 @@
+import{_ as a}from"./Cb4J03IE.js";import{d as t,u as c,a as r,g as s,o as n}from"./MQ56nbrW.js";import"./BhNlVoLZ.js";import"./oSyfOkn3.js";const l=t({__name:"privacy",setup(p){const{t:e}=c();return r({title:()=>e("meta.privacy")}),(_,m)=>{const o=a;return n(),s(o,{"doc-key":"privacy"})}}});export{l as default};
